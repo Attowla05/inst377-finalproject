@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GameForYou</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a class="brand" href="/">GameForYou</a>
+    <a href="/">Home</a>
+    <a href="about.html">About</a>
+    <a href="help.html">Help</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="random.html">Random</a>
+  </nav>
+  <main>
+    <section class="hero">
+      <h1>GAME FOR YOU</h1>
+      <p>find the game... for you.</p>
+      <form id="search-form">
+        <input id="search" type="search" placeholder="Find your game...">
+        <select id="genre"><option value="">All genres</option></select>
+        <button type="submit">Search</button>
+      </form>
+    </section>
+    <h2>Featured</h2>
+    <div class="swiper">
+      <div class="swiper-wrapper" id="featured"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+    <h2>Results</h2>
+    <div id="results" class="grid"></div>
+    <h2>Your favorites</h2>
+    <div id="favorites" class="grid"></div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
